@@ -10,7 +10,7 @@ Personal website and portfolio of Jungyoul Yu (nalbam) - Agent Platform Engineer
 
 This is the personal website of Jungyoul Yu (nalbam), featuring:
 
-- **Minimal Homepage**: Clean about.me-style landing page with profile photo, bio, social links, and resume CTA
+- **Minimal Homepage**: Clean about.me-style landing page with profile photo, work at Clush, independent tools at OpsPresso, social links, and resume
 - **Random Profile Rotation**: Three profile photos selected randomly on load; click the photo to flip to the next
 - **Auto Light/Dark Theme**: Follows system `prefers-color-scheme` — no manual toggle
 - **Interactive Space Scene**: Full Phaser-based space environment preserved at [`/space.html`](https://www.nalbam.com/space.html) with scientifically-accurate black holes, meteors, UFOs, and physics simulation
